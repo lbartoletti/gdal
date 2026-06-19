@@ -12,6 +12,7 @@ add_library(
   ogrutils.cpp
   ogrgeomcoordinateprecision.cpp
   ogrgeometry.cpp
+  ogrsfcgaloperations.cpp
   ogrgeometrycollection.cpp
   ogrmultipolygon.cpp
   ogrsurface.cpp
